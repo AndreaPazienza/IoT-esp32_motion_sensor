@@ -1,6 +1,6 @@
 # ESP32 Motion Sensor Node
 
-Challenge project for the Internet of Things course at Politecnico di Milano. The project implements an energy-efficient ESP32 motion sensor node that sends its readings via ESP-NOW, developed in C++ and simulated on Wokwi. The repository contains the firmware, the circuits, the power measurements and the challenge report.
+Project for the Internet of Things course at Politecnico di Milano. The project implements an energy-efficient ESP32 motion sensor node that sends its readings via ESP-NOW, developed in C++ and simulated on Wokwi. The repository contains the firmware, the circuits, the power measurements and the project report.
 
 ---
 
@@ -22,7 +22,7 @@ The improved version turns on Wi-Fi only when the sensed state changes and lower
     - `mainImproved.ino`: Transmits only when the sensed state changes, with a reduced transmission power.
     - `diagram.json`: Wokwi circuit of the improved version.
   - `Input/`: Contains the power measurements used for the energy estimation (`deep_sleep.csv`, `sender.csv`, `sensor-read.csv`).
-- `Deliverables/`: Contains the challenge report.
+- `Deliverables/`: Contains the project report.
 
 ---
 
@@ -38,7 +38,7 @@ To run your own copy, create a new ESP32 project on [Wokwi](https://wokwi.com) a
 
 ## Documentation
 
-- [Challenge report](Deliverables/Report.pdf)
+- [Project report](Deliverables/Report.pdf)
 
 ---
 
